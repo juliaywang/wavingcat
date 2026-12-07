@@ -1,5 +1,5 @@
-WavingCat is a tangible notification system desk companion inspired by the beckoning maneki-neko
-I wanted a trinket you could notice out of the corner of your eye: The screen shows a random cat photo, then waves.
+WavingCat is a tangible notification system desk companion inspired by the beckoning maneki-neko.
+I wanted a trinket you could notice out of the corner of your eye: when the screen shows a random cat photo, it waves!
 
 What you need:
 - Original LilyGO T-Display ESP32
