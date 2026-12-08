@@ -18,9 +18,9 @@ Build and wire the cat:
 
 Run it!
 1. In Arduino IDE, install esp32 by Espressif Systems (3.x) through Boards Manager. In Library Manager, install TFT_eSPI, TJpg_Decoder, and ESP32Servo.
-2. User_Setup_Select.h is a configuration file that allows us to connect to pin 25, so copy it into the installed TFT_eSPI library.
+2. Copy User_Setup_Select.h from this repo into the installed TFT_eSPI folder, replacing the existing file. This selects the correct screen driver and pins for the ESP32.
 3. Open [WavingCat.ino](WavingCat/WavingCat.ino) in Arduino. Make sure the Wifi name and password fields match your Wifi.
 4. Connect the ESP32 over USB, select ESP32 Dev Module and the board’s USB port, then click Upload.
 5. Run it and have fun!
 
-![WavingCat demo](./IMG_32023-ezgif.com-crop.gif)
+![WavingCat demo](./wavingcat.gif)
